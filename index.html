@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trishanth Karthik — Full Stack Developer & AI Builder</title>
+  <meta name="description" content="Trishanth Karthik M — Full Stack Developer & AI Builder. CSE @ KPR Institute, Coimbatore. Open to internships."/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>"/>
+</head>
+<body>
+
+<!-- ── LOADER ──────────────────────────────────── -->
+<div id="loader">
+  <div class="ldr-code">
+    <div class="ldr-line"><span class="lp">&gt;</span> <span class="lt" id="lt1"></span></div>
+    <div class="ldr-line"><span class="lp">&gt;</span> <span class="lt" id="lt2"></span></div>
+    <div class="ldr-line"><span class="lp">&gt;</span> <span class="lt" id="lt3"></span></div>
+    <div class="ldr-line"><span class="lp">&gt;</span> <span class="lt" id="lt4"></span></div>
+  </div>
+  <div class="ldr-bar"><div class="ldr-fill" id="ldr-fill"></div></div>
+  <div class="ldr-pct"><span id="ldr-pct">0</span>%</div>
+</div>
+
+<!-- ── CURSOR ──────────────────────────────────── -->
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<!-- ── SCROLL PROGRESS ─────────────────────────── -->
+<div id="spb"></div>
+
+<!-- ── LEFT SOCIAL BAR ─────────────────────────── -->
+<div id="left-bar">
+  <a href="https://github.com/Trishanthkarthik" target="_blank" rel="noopener" class="lb-icon" title="GitHub">
+    <svg viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+  </a>
+  <a href="https://www.linkedin.com/in/trishanth-karthik/" target="_blank" rel="noopener" class="lb-icon" title="LinkedIn">
+    <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+  </a>
+  <a href="mailto:trishanthkarthik.28@gmail.com" class="lb-icon" title="Email">
+    <svg viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+  </a>
+</div>
+
+<!-- ── NAVBAR ───────────────────────────────────── -->
+<nav id="nav">
+  <div class="nav-logo">
+    <span class="nl-bracket">[</span>
+    <span class="nl-icon">⚡</span>
+    <span class="nl-name">trishanth.os</span>
+    <span class="nl-bracket">]</span>
+    <span class="nl-live">● LIVE</span>
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#home">overview</a></li>
+    <li><a href="#projects">projects</a></li>
+    <li><a href="#skills">skills</a></li>
+    <li><a href="#experience">experience</a></li>
+    <li><a href="#contact">contact</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <button id="theme-toggle" aria-label="Toggle theme" title="Press T to toggle">
+      <span id="tt-icon">🌙</span>
+      <span id="tt-label">light</span>
+    </button>
+    <button class="nav-burger" id="nav-burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile nav -->
+<div id="mob-nav">
+  <a href="#home" class="mob-a">overview</a>
+  <a href="#projects" class="mob-a">projects</a>
+  <a href="#skills" class="mob-a">skills</a>
+  <a href="#experience" class="mob-a">experience</a>
+  <a href="#contact" class="mob-a">contact</a>
+</div>
+
+<!-- ── MATRIX RAIN (fixed, full page background) ── -->
+<canvas id="matrix-rain"></canvas>
+
+<!-- ╔══════════════════════════════════════════════╗
+     ║                  HERO                        ║
+     ╚══════════════════════════════════════════════╝ -->
+<section id="home">
+
+  <!-- Dark gradient overlay so text is readable -->
+  <div class="hero-overlay"></div>
+
+  <div class="hero-wrap">
+
+    <!-- LEFT -->
+    <div class="hero-left">
+      <div class="hero-badge rv">
+        <span class="hb-dot"></span>
+        <span>AI-POWERED DEVELOPER PORTFOLIO · v2.5</span>
+      </div>
+
+      <h1 class="hero-name rv d1">
+        <span class="hn-first">TRISHANTH</span>
+        <span class="hn-last">KARTHIK M<span class="hn-dot">.</span></span>
+      </h1>
+
+      <p class="hero-role rv d2">FULL STACK DEVELOPER · AI BUILDER</p>
+
+      <div class="hero-terminal rv d3">
+        <span class="ht-dollar">$</span>
+        <span id="tw-text"></span>
+        <span class="ht-cursor">|</span>
+      </div>
+
+      <p class="hero-bio rv d3">
+        Building intelligent web applications, AI-powered tools and real-world systems.<br/>
+        CSE @ <strong>KPR Institute, Coimbatore</strong> — Graduating 2027.
+      </p>
+
+      <div class="hero-btns rv d4">
+        <a href="#projects" class="hbtn hbtn-primary">
+          <span>⚡</span> Explore Projects
+        </a>
+        <a href="#" id="resume-btn" download="Trishanth_Karthik_Resume.pdf" class="hbtn hbtn-outline">
+          <span>↓</span> Resume
+        </a>
+        <a href="mailto:trishanthkarthik.28@gmail.com" class="hbtn hbtn-ghost">Contact Me</a>
+      </div>
+
+      <div class="hero-stats rv d5">
+        <div class="hstat">
+          <div class="hstat-n" data-t="3">0</div>
+          <div class="hstat-sub">Live Projects</div>
+          <div class="hstat-delta">↑ deployed</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-n" data-t="2">0</div>
+          <div class="hstat-sub">Internships</div>
+          <div class="hstat-delta">↑ industry</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-n" data-t="7.7" data-f>0</div>
+          <div class="hstat-sub">CGPA</div>
+          <div class="hstat-delta">↑ KPR IET</div>
+        </div>
+        <div class="hstat">
+          <div class="hstat-n" data-t="3">0</div>
+          <div class="hstat-sub">Certifications</div>
+          <div class="hstat-delta">✓ verified</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT — Photo with hacker frame (no animation class = always stable) -->
+    <div class="hero-right">
+      <div class="photo-system">
+        <!-- Corner bracket decorations -->
+        <div class="pc-tl"></div>
+        <div class="pc-tr"></div>
+        <div class="pc-bl"></div>
+        <div class="pc-br"></div>
+
+        <!-- Scan line that sweeps across photo -->
+        <div class="photo-scan"></div>
+
+        <!-- HUD overlays -->
+        <div class="phud phud-top">
+          <span class="phud-label">ID // TK_2025</span>
+          <span class="phud-val">▐█▌ VERIFIED</span>
+        </div>
+        <div class="phud phud-bot">
+          <span class="phud-label">STATUS</span>
+          <span class="phud-val phud-green">● ACTIVE</span>
+        </div>
+
+        <!-- The actual photo -->
+        <div class="photo-frame">
+          <img
+            src="profile.jpg"
+            alt="Trishanth Karthik M — Full Stack Developer"
+            class="photo-img"
+            id="profile-photo"
+          />
+          <!-- Glitch overlay layers -->
+          <div class="photo-glitch g1" id="glitch1"></div>
+          <div class="photo-glitch g2" id="glitch2"></div>
+        </div>
+
+        <!-- Floating info tag -->
+        <div class="photo-tag">
+          <div class="ptag-dot"></div>
+          Currently open to <strong>Internships</strong>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── TECH MARQUEE ─────────────────────────────── -->
+<div class="marquee-wrap">
+  <div class="marquee-track" id="marquee-track"></div>
+</div>
+
+<!-- ╔══════════════════════════════════════════════╗
+     ║               PROJECTS                       ║
+     ╚══════════════════════════════════════════════╝ -->
+<section id="projects" class="sec">
+  <div class="sec-inner">
+    <div class="sec-hdr rv">
+      <div class="sec-label">
+        <span class="sl-hash">#</span>projects
+        <div class="sl-line"></div>
+      </div>
+      <a href="https://github.com/Trishanthkarthik" target="_blank" rel="noopener" class="sec-link">
+        View all ⟶
+      </a>
+    </div>
+
+    <div class="proj-grid">
+
+      <div class="pcard rv">
+        <div class="pcard-img">
+          <div class="pcard-thumb">
+            <span class="pct-icon">🧠</span>
+            <div class="pct-lines">
+              <div class="pct-l"></div><div class="pct-l w60"></div>
+              <div class="pct-l w40"></div><div class="pct-l w80"></div>
+            </div>
+          </div>
+          <div class="pcard-badge">LIVE</div>
+          <div class="pcard-num">01</div>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-stack">Node.js · Express.js · OpenRouter API · Tesseract.js · PDF-Parse · Multer · Render</div>
+          <h3 class="pcard-title">AI Exam Question Generator</h3>
+          <p class="pcard-desc">Uploads PDFs/images → OCR text extraction → LLM processes → structured exam questions. Full AI pipeline, deployed live.</p>
+          <div class="pcard-links">
+            <a href="https://question-generator-ai.onrender.com/" target="_blank" rel="noopener" class="pl-btn">Live ⟺</a>
+            <a href="https://github.com/Trishanthkarthik" target="_blank" rel="noopener" class="pl-btn pl-ghost">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard rv d2">
+        <div class="pcard-img">
+          <div class="pcard-thumb">
+            <span class="pct-icon">💬</span>
+            <div class="pct-lines">
+              <div class="pct-l w80"></div><div class="pct-l w50"></div>
+              <div class="pct-l"></div><div class="pct-l w60"></div>
+            </div>
+          </div>
+          <div class="pcard-badge">LIVE</div>
+          <div class="pcard-num">02</div>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-stack">JavaScript · Node.js · Express.js · OpenRouter API · Render</div>
+          <h3 class="pcard-title">Mini AI Chatbot</h3>
+          <p class="pcard-desc">Real-time conversational AI with OpenRouter API. Smooth chat UI, full frontend-to-backend integration, live on Render.</p>
+          <div class="pcard-links">
+            <a href="https://mini-ai-chatbot-wnb5.onrender.com/" target="_blank" rel="noopener" class="pl-btn">Live ⟺</a>
+            <a href="https://github.com/Trishanthkarthik" target="_blank" rel="noopener" class="pl-btn pl-ghost">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pcard rv d3">
+        <div class="pcard-img">
+          <div class="pcard-thumb">
+            <span class="pct-icon">💰</span>
+            <div class="pct-lines">
+              <div class="pct-l w60"></div><div class="pct-l"></div>
+              <div class="pct-l w40"></div><div class="pct-l w70"></div>
+            </div>
+          </div>
+          <div class="pcard-badge">LIVE</div>
+          <div class="pcard-num">03</div>
+        </div>
+        <div class="pcard-body">
+          <div class="pcard-stack">HTML5 · CSS3 · JavaScript · LocalStorage · Vercel</div>
+          <h3 class="pcard-title">Expense Tracker App</h3>
+          <p class="pcard-desc">Full CRUD expense management — add, delete, track budgets. Responsive design, deployed on Vercel with persistence.</p>
+          <div class="pcard-links">
+            <a href="https://expense-tracker-nine-zeta-33.vercel.app/" target="_blank" rel="noopener" class="pl-btn">Live ⟺</a>
+            <a href="https://github.com/Trishanthkarthik" target="_blank" rel="noopener" class="pl-btn pl-ghost">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════════════════╗
+     ║                 SKILLS                       ║
+     ╚══════════════════════════════════════════════╝ -->
+<section id="skills" class="sec">
+  <div class="sec-inner">
+    <div class="sec-hdr rv">
+      <div class="sec-label"><span class="sl-hash">#</span>skills<div class="sl-line"></div></div>
+    </div>
+
+    <div class="skills-wrap">
+      <div class="skill-cat rv">
+        <div class="scat-label">// Languages</div>
+        <div class="scat-pills">
+          <span class="spill">🟨 JavaScript</span>
+          <span class="spill">🐍 Python</span>
+          <span class="spill">⚙️ C++</span>
+          <span class="spill">☕ Java</span>
+          <span class="spill">🔵 C</span>
+        </div>
+      </div>
+      <div class="skill-cat rv d1">
+        <div class="scat-label">// Frontend</div>
+        <div class="scat-pills">
+          <span class="spill">🌐 HTML5</span>
+          <span class="spill">🎨 CSS3</span>
+          <span class="spill">📱 Responsive</span>
+        </div>
+      </div>
+      <div class="skill-cat rv d2">
+        <div class="scat-label">// Backend</div>
+        <div class="scat-pills">
+          <span class="spill">🟢 Node.js</span>
+          <span class="spill">🚂 Express.js</span>
+          <span class="spill">🔌 REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-cat rv d3">
+        <div class="scat-label">// AI &amp; Libraries</div>
+        <div class="scat-pills">
+          <span class="spill">🤖 OpenRouter API</span>
+          <span class="spill">⚡ Prompt Engineering</span>
+          <span class="spill">📄 PDF-Parse</span>
+          <span class="spill">🔍 Tesseract.js</span>
+          <span class="spill">📤 Multer</span>
+        </div>
+      </div>
+      <div class="skill-cat rv d4">
+        <div class="scat-label">// Deploy &amp; Tools</div>
+        <div class="scat-pills">
+          <span class="spill">🐙 Git / GitHub</span>
+          <span class="spill">☁️ Render</span>
+          <span class="spill">▲ Vercel</span>
+          <span class="spill">💻 VS Code</span>
+          <span class="spill">🗄️ SQL</span>
+          <span class="spill">☁️ IaaS / PaaS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════════════════╗
+     ║               EXPERIENCE                     ║
+     ╚══════════════════════════════════════════════╝ -->
+<section id="experience" class="sec">
+  <div class="sec-inner">
+    <div class="sec-hdr rv">
+      <div class="sec-label"><span class="sl-hash">#</span>experience<div class="sl-line"></div></div>
+    </div>
+
+    <div class="exp-grid">
+      <div class="exp-sidebar rv-l">
+        <h2 class="exps-title">Real-world experience.</h2>
+        <p class="exps-sub">Not just side projects — actual industry internships with real companies and real users.</p>
+        <div class="exps-stats">
+          <div class="es-row"><span class="es-n">2</span><span class="es-l">Professional Internships</span></div>
+          <div class="es-row"><span class="es-n">3+</span><span class="es-l">Certifications</span></div>
+          <div class="es-row"><span class="es-n">7.7</span><span class="es-l">Academic CGPA</span></div>
+        </div>
+      </div>
+
+      <div class="exp-timeline rv-r">
+        <div class="etl-item" style="--ec:#6366F1">
+          <div class="etl-top">
+            <div>
+              <div class="etl-role">Full Stack Developer Intern</div>
+              <div class="etl-org">TechNeurons Consulting Solutions Pvt. Ltd.</div>
+            </div>
+            <span class="etl-date">Jun – Jul 2025</span>
+          </div>
+          <ul class="etl-list">
+            <li>Built responsive UIs and integrated backend REST APIs in a production environment.</li>
+            <li>Delivered functional web features collaborating with a cross-functional engineering team.</li>
+          </ul>
+        </div>
+
+        <div class="etl-item" style="--ec:#10B981">
+          <div class="etl-top">
+            <div>
+              <div class="etl-role">Cloud Computing Intern</div>
+              <div class="etl-org">Codec Technologies Pvt. Ltd.</div>
+            </div>
+            <span class="etl-date">Jan – Feb 2025</span>
+          </div>
+          <ul class="etl-list">
+            <li>Gained hands-on knowledge of IaaS, PaaS, and SaaS cloud service models.</li>
+            <li>Studied cloud deployment strategies and infrastructure fundamentals.</li>
+          </ul>
+        </div>
+
+        <div class="etl-item" style="--ec:#A78BFA">
+          <div class="etl-top">
+            <div>
+              <div class="etl-role">B.E. Computer Science Engineering</div>
+              <div class="etl-org">KPR Institute of Engineering &amp; Technology, Coimbatore</div>
+            </div>
+            <span class="etl-date">2023 – 2027</span>
+          </div>
+          <ul class="etl-list"><li>CGPA: 7.7 / 10 — Software engineering, AI/ML, web systems.</li></ul>
+        </div>
+
+        <div class="etl-item" style="--ec:#F59E0B">
+          <div class="etl-top">
+            <div>
+              <div class="etl-role">Higher Secondary — 80%</div>
+              <div class="etl-org">Chellammal Matriculation Higher Secondary School</div>
+            </div>
+            <span class="etl-date">2022 – 2023</span>
+          </div>
+          <ul class="etl-list"><li>Board: 80% — Maths &amp; Computer Science specialisation.</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Certifications -->
+    <div class="certs-section">
+      <div class="certs-hdr rv">
+        <div class="certs-label">
+          <span class="cl-hash">#</span> certifications
+          <div class="cl-line"></div>
+        </div>
+      </div>
+      <div class="certs-row">
+      <div class="cert-card rv">
+        <span class="cert-icon">🏅</span>
+        <div class="cert-name">Build &amp; Deploy Apps with Google AI Studio</div>
+        <div class="cert-meta">
+          <span class="cert-issuer">GUVI</span>
+          <span class="cert-year">2026</span>
+        </div>
+      </div>
+      <div class="cert-card rv d2">
+        <span class="cert-icon">🤖</span>
+        <div class="cert-name">Career Essentials in Generative AI</div>
+        <div class="cert-meta">
+          <span class="cert-issuer">Microsoft</span>
+          <span class="cert-year">✓ Verified</span>
+        </div>
+      </div>
+      <div class="cert-card rv d3">
+        <span class="cert-icon">🔐</span>
+        <div class="cert-name">Cyber Security</div>
+        <div class="cert-meta">
+          <span class="cert-issuer">NPTEL — IIT Kanpur</span>
+          <span class="cert-year">✓ Verified</span>
+        </div>
+      </div>
+    </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ╔══════════════════════════════════════════════╗
+     ║               CONTACT                        ║
+     ╚══════════════════════════════════════════════╝ -->
+<section id="contact" class="sec">
+  <div class="sec-inner">
+    <div class="sec-hdr rv">
+      <div class="sec-label"><span class="sl-hash">#</span>contact<div class="sl-line"></div></div>
+    </div>
+
+    <div class="contact-wrap">
+      <div class="contact-left rv-l">
+        <h2 class="contact-title">Let's build<br/><span class="ct-outline">something</span><br/>together.</h2>
+        <p class="contact-sub">Open to internships, freelance projects, and collaborations. Response within 24 hours.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;">
+          <a href="mailto:trishanthkarthik.28@gmail.com" class="hbtn hbtn-primary">Send Email ↗</a>
+          <a href="https://www.linkedin.com/in/trishanth-karthik/" target="_blank" rel="noopener" class="hbtn hbtn-outline">LinkedIn ↗</a>
+        </div>
+      </div>
+      <div class="contact-box rv-r">
+        <div class="cbox-title">// message me here</div>
+        <div class="cbox-row"><span class="cr-icon">📧</span><span>trishanthkarthik.28@gmail.com</span></div>
+        <div class="cbox-row"><span class="cr-icon">💼</span><span>linkedin.com/in/trishanth-karthik</span></div>
+        <div class="cbox-row"><span class="cr-icon">🐙</span><span>github.com/Trishanthkarthik</span></div>
+        <div class="cbox-row"><span class="cr-icon">📱</span><span>+91-9361647606</span></div>
+        <div class="cbox-row" style="border:none"><span class="cr-icon">📍</span><span>Coimbatore, Tamil Nadu 🇮🇳</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ─────────────────────────────────── -->
+<footer>
+  <div class="footer-in">
+    <div class="f-logo">trishanth_karthik.js</div>
+    <div class="f-copy">// © 2025 — designed &amp; built by trishanth</div>
+    <div class="f-links">
+      <a href="https://github.com/Trishanthkarthik" target="_blank" rel="noopener">#github</a>
+      <a href="https://www.linkedin.com/in/trishanth-karthik/" target="_blank" rel="noopener">#linkedin</a>
+      <a href="mailto:trishanthkarthik.28@gmail.com">#email</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ── BACK TO TOP ────────────────────────────── -->
+<button id="btt" aria-label="Back to top">↑</button>
+
+<!-- ╔══════════════════════════════════════════════╗
+     ║              TK.AI CHATBOT                   ║
+     ╚══════════════════════════════════════════════╝ -->
+
+<!-- Floating trigger button -->
+<button id="bot-trigger" aria-label="Open TK.ai chatbot">
+  <span class="bt-icon">🤖</span>
+  <span class="bt-label">TK.ai</span>
+  <span class="bt-ping"></span>
+</button>
+
+<!-- Chat panel -->
+<div id="chat-panel" class="chat-hidden">
+  <div class="chat-header">
+    <div class="ch-left">
+      <div class="ch-avatar">TK</div>
+      <div>
+        <div class="ch-name">TK.ai</div>
+        <div class="ch-status"><span class="cs-dot"></span> online · knows everything about Trishanth</div>
+      </div>
+    </div>
+    <button id="chat-close" aria-label="Close chat">✕</button>
+  </div>
+
+  <div class="chat-body" id="chat-body">
+    <!-- Messages injected by JS -->
+  </div>
+
+  <div class="chat-suggestions" id="chat-suggestions">
+    <button class="csug" data-q="Who is Trishanth?">Who is Trishanth?</button>
+    <button class="csug" data-q="What are his skills?">His skills</button>
+    <button class="csug" data-q="Tell me about his projects">Projects</button>
+    <button class="csug" data-q="How to contact Trishanth?">Contact</button>
+  </div>
+
+  <div class="chat-input-wrap">
+    <input
+      type="text"
+      id="chat-input"
+      placeholder="Ask me anything about Trishanth..."
+      autocomplete="off"
+      maxlength="200"
+    />
+    <button id="chat-send" aria-label="Send message">↗</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
